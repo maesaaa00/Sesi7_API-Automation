@@ -1,0 +1,20 @@
+{
+    "name": "SESI 6 PROJECT TEST MAESA",
+    "version": "1.0.0",
+    "description": "MEMBUAT TEST AUTOMATION MENGGUNAKAN MOCHA",
+    "type": "module",
+    "scripts": {
+        "testmaesa": "node --experimental-vm-modules ./node_modules/mocha/bin/mocha \"test/**/*.js\" --reporter mocha-simple-html-reporter --reporter-options output=maesa-sesi7.html"
+    },
+    "dependencies": {
+        "ajv": "^8.12.0",
+        "node-fetch": "^3.3.1"
+    },
+    "devDependencies": {
+        "ajv": "^8.12.0",
+        "chai": "^4.3.8",
+        "mocha": "^10.2.0",
+        "mocha-simple-html-reporter": "^2.0.0",
+        "node-fetch": "^3.3.1"
+    }
+}
